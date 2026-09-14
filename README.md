@@ -1,2 +1,7 @@
 # Cloud-CIS-Auditor
-Cloud Secure Configuration Review with CIS Benchmark
+
+- The tool currently audits GCP, Azure, AWS and DigitalOcean
+
+```To run the app
+streamlit run app.py
+```
